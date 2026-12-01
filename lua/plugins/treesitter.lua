@@ -17,6 +17,7 @@ return {
         "json",
         "yaml",
         "qmljs",
+        "roc",
         "zig",
 
         -- General

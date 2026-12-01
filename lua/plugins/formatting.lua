@@ -12,6 +12,7 @@ return {
       typescript = { "biome" },
       yaml = { "yamlfmt" },
       qml = { "qmlformat" },
+      roc = { "roc" },
       zig = { "zigfmt" },
     },
   },

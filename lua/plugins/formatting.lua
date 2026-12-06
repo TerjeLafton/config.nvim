@@ -7,6 +7,7 @@ return {
       gleam = { "gleam" },
       go = { "gofumpt" },
       lua = { "stylua" },
+      nix = { "alejandra" },
       json = { "biome" },
       rust = { "rustfmt" },
       typescript = { "biome" },

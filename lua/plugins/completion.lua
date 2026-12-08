@@ -46,6 +46,15 @@ return {
           module = "lazydev.integrations.blink",
           score_offset = 100,
         },
+        swank = {
+          name = "Swank",
+          module = "swank.sources.blink",
+          score_offset = 100,
+        },
+      },
+      per_filetype = {
+        lisp = { "lsp", "swank", "path", "snippets", "buffer" },
+        commonlisp = { "lsp", "swank", "path", "snippets", "buffer" },
       },
     },
   },

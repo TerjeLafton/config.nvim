@@ -10,7 +10,13 @@ return {
   {
     "windwp/nvim-autopairs",
     event = "InsertEnter",
-    opts = { check_ts = true },
+    opts = {
+      check_ts = true,
+      -- Parinfer owns parenthesis balancing in Lisp buffers.
+      enabled = function(bufnr)
+        return vim.bo[bufnr].filetype ~= "lisp"
+      end,
+    },
   },
 
   {

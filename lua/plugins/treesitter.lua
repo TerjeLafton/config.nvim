@@ -12,6 +12,7 @@ return {
         "gleam",
         "go",
         "lua",
+        "nix",
         "typescript",
         "rust",
         "typst",
